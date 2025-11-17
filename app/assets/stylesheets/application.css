@@ -13,3 +13,51 @@
  *= require_tree .
  *= require_self
  */
+
+p {
+  font-style: italic;
+}
+
+.body {
+      font-family: sans-serif;
+      font-size: 1.1em;
+    }
+
+.button {
+  background-color: rgb(42, 127, 169);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 19px;
+
+}
+
+div {
+  margin-top: 20px; /* space from the top */
+  margin-left: 20px; /* space from the left */
+}
+
+.input {
+  width: 600px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.question {
+  background-color: #f0f0f0; /* Light gray background */
+  padding: 15px; /* Space inside the box */
+  margin-bottom: 10px; /* Space below the box */
+  border-radius: 5px; /* Rounded corners */
+  font-style: italic;
+}
+
+.answer {
+  background-color: #fff4c2; /* Light yellow background */
+  padding: 15px; /* Space inside the box */
+  border-left: 5px solid #ffd700; /* Yellow border on the left */
+  margin-bottom: 10px; /* Space below the box */
+  border-radius: 5px; /* Rounded corners */
+
+}
